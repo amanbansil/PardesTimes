@@ -1,0 +1,14 @@
+{
+  "name": "pardestimes",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "wrangler": "4.172.1"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.7.284"
+  }
+}

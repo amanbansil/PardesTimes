@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "pardestimes",
+  "compatibility_date": "2026-06-01",
+  "pages_build_output_dir": "./public",
+  "r2_buckets": [
+    {
+      "binding": "NEWSPAPERS",
+      "bucket_name": "pardestimes-newspapers"
+    }
+  ],
+  "env": {
+    "preview": {
+      "r2_buckets": [
+        {
+          "binding": "NEWSPAPERS",
+          "bucket_name": "pardestimes-newspapers"
+        }
+      ]
+    }
+  }
+}

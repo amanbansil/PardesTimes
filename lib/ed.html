@@ -1,0 +1,16 @@
+<div class="ed">
+                <a class="ed-cover" href="read.php?f={{file}}" aria-label="Read the {{date}} newspaper">
+                  <span class="cover">
+                    <img src="{{cover}}" width="360" height="442" loading="lazy" alt="" onerror="this.parentNode.className+=' is-missing'">
+                    <span class="cover-fallback" aria-hidden="true"><b>Pardes Times</b><i>{{short}}</i></span>{{badge}}
+                                      </span>
+                </a>
+                <span class="ed-info">
+                  <a class="ed-date" href="read.php?f={{file}}" tabindex="-1">{{short}}</a>
+                  <span class="ed-day">{{weekday}}</span>
+                  <span class="ed-actions">
+                    <a class="ed-btn ed-read" href="read.php?f={{file}}" tabindex="-1"><svg class="ic"><use href="#i-paper"/></svg><span class="ed-btn-text"><span>Read</span><small lang="pa">ਪੜ੍ਹੋ</small></span></a>
+                    <a class="ed-btn ed-dl" href="newspaper/{{file}}" download aria-label="Download the {{date}} newspaper ({{size}})"><svg class="ic"><use href="#i-download"/></svg><span class="ed-btn-text"><span>Download</span><small lang="pa">ਡਾਊਨਲੋਡ</small></span></a>
+                  </span>
+                </span>
+              </div>

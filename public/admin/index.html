@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check an edition · Pardes Times</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#101d46;font:18px/1.5 system-ui}
+header{background:#101d46;color:white;border-bottom:4px solid #d39d43;padding:18px;text-align:center;font:bold 30px Georgia}
+main{margin:5vh auto;padding:0 22px;max-width:580px}h1{font: bold 38px Georgia;margin-bottom:10px}
+#drop{display:block;background:white;border:2px dashed #7e89a6;padding:28px 12px;text-align:center;border-radius:10px;cursor:pointer;overflow-wrap:anywhere}
+#drop.over,#drop:focus-within{outline:3px solid #bd7920}button,input{font:inherit;padding:12px;border-radius:6px;border:1px solid #7e89a6}
+button{background:#122768;color:white;font-weight:bold;cursor:pointer}#file{position:absolute;width:1px;height:1px;opacity:0}
+#status{font-weight:bold}.error{color:#99261e}small{display:block;margin-top:28px;border-top:1px solid #ccc;padding-top:14px}
+</style>
+<header>Pardes Times</header>
+<main>
+<h1>New edition</h1>
+<p>Choose one newspaper PDF. Use a date like <strong>2026.12.18.pdf</strong> in the filename.</p>
+<div id="drop"><button type="button" id="choose">Choose PDF</button><input id="file" type="file" accept=".pdf,application/pdf" aria-label="Newspaper PDF" tabindex="-1"><div id="name">or drop it here</div></div>
+<div id="proof"></div><p id="status" aria-live="polite"></p>
+<label hidden id="correction">Issue date<br><input id="date" type="date"></label>
+<p id="usage"></p>
+<button id="publish" disabled>Publish edition</button>
+<p id="open" hidden><a href="/">View the newspaper</a></p>
+<small>Only the publisher can upload. Existing editions cannot be replaced. The storage safety limit is 9 GB.</small>
+</main>
+<style>
+button:disabled{opacity:.5;cursor:default} #publish{width:100%;padding:16px} #usage{font-size:16px}
+#proof canvas{width:100%;height:auto;box-shadow:0 3px 12px #12276824}
+#proof{width:160px;margin:18px auto}#status{white-space:pre-line}
+</style>
+<script src="date.js"></script>
+<script type="module" src="upload.js"></script>
+</html>
